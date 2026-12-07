@@ -15,4 +15,16 @@ I lead engineering across the stack: on-chain programs, real-time market data, t
 
 TypeScript · Node.js · PostgreSQL · Redis · Rust · Solidity · Foundry · React · React Native · Expo
 
+### Open source
+
+A set of front-end UI builds I designed and built, open-sourced under MIT — free to use, learn from and build on:
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[aero-drift](https://github.com/eliab-dev/aero-drift)** | Animated sneaker product landing | HTML · CSS · vanilla JS |
+| **[lueur-site](https://github.com/eliab-dev/lueur-site)** | Concept-product site with a draggable day-arc and WebGL light | Next.js · three.js |
+| **[eliasb-wellness](https://github.com/eliab-dev/eliasb-wellness)** | Animated wellness-supplement hero | Next.js · Tailwind |
+| **[halden-dashboard](https://github.com/eliab-dev/halden-dashboard)** | SaaS account-health admin dashboard | Next.js · Tailwind · Framer Motion |
+| **[orvo-app](https://github.com/eliab-dev/orvo-app)** | Animated mobile app UI | React Native · Expo |
+
 The platform's code is private; the contribution graph reflects that work.
